@@ -1,0 +1,2 @@
+{ "name": "lembur-bki-surabaya", "version": "1.0.0", "private": true, "description": "Pengajuan lembur karyawan BKI Cabang Komersial Surabaya",
+  "scripts": { "start": "node --env-file-if-exists=.env server.js", "backup": "node --env-file-if-exists=.env scripts/backup.js" }, "engines": { "node": ">=22.13" } }
