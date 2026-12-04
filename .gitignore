@@ -3,3 +3,5 @@ data/*
 !data/.gitkeep
 backups
 .env
+.env*.local
+.vercel
